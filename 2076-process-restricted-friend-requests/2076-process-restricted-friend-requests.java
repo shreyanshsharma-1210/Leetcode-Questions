@@ -1,0 +1,69 @@
+
+class Solution {
+
+    int[] parent;
+
+    public int find(int x) {
+        if (parent[x] != x) {
+            parent[x] = find(parent[x]);
+        }
+
+        return parent[x];
+    }
+
+    public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
+
+        parent = new int[n];
+
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
+
+        boolean[] result = new boolean[requests.length];
+
+        for (int i = 0; i < requests.length; i++) {
+
+            int u = requests[i][0];
+            int v = requests[i][1];
+
+            int pu = find(u);
+            int pv = find(v);
+
+            // Already in the same group
+            if (pu == pv) {
+                result[i] = true;
+                continue;
+            }
+
+            boolean canMerge = true;
+
+            // Check every restriction
+            for (int[] r : restrictions) {
+
+                int x = find(r[0]);
+                int y = find(r[1]);
+
+                // Would merging pu and pv connect restricted people?
+                if ((pu == x && pv == y) ||
+                    (pu == y && pv == x)) {
+
+                    canMerge = false;
+                    break;
+                }
+            }
+
+            if (canMerge) {
+
+                parent[pu] = pv;
+
+                result[i] = true;
+
+            } else {
+
+                result[i] = false;
+            }
+        }
+
+        return result;
+    }
+}
