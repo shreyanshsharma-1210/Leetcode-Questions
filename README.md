@@ -142,6 +142,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0062-unique-paths) |
@@ -282,6 +283,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0050-powx-n) |
 ## Heap (Priority Queue)
 |  |
@@ -304,4 +306,8 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
