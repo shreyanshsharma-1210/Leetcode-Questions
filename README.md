@@ -25,6 +25,7 @@
 | [1254-number-of-closed-islands](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1254-number-of-closed-islands) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -83,6 +84,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -294,6 +296,7 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -310,4 +313,16 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0002-add-two-numbers) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
