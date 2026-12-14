@@ -77,6 +77,7 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0066-plus-one) |
+| [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -113,6 +114,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2295-replace-elements-in-an-array) |
@@ -161,6 +163,7 @@
 | [0062-unique-paths](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0069-sqrtx) |
+| [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0172-factorial-trailing-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -348,4 +351,16 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2301-match-substring-after-replacement) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
