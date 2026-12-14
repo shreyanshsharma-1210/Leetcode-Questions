@@ -76,6 +76,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
 | [0066-plus-one](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -146,6 +147,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -261,6 +263,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3983-subsequence-after-one-replacement) |
