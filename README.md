@@ -56,6 +56,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3665-twisted-mirror-path-count](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3693-climbing-stairs-ii) |
@@ -84,6 +85,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2295-replace-elements-in-an-array) |
@@ -239,6 +241,7 @@
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1254-number-of-closed-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3665-twisted-mirror-path-count) |
 ## Sliding Window
