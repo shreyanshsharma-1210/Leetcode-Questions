@@ -87,6 +87,7 @@
 | [0088-merge-sorted-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -125,6 +126,7 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
+| [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2295-replace-elements-in-an-array) |
@@ -158,6 +160,7 @@
 | ------- |
 | [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -204,6 +207,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Union-Find
@@ -390,4 +394,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
