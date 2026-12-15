@@ -232,6 +232,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
+| [0125-valid-palindrome](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -270,6 +271,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
+| [0125-valid-palindrome](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0125-valid-palindrome) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3983-subsequence-after-one-replacement) |
