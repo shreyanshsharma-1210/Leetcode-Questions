@@ -243,6 +243,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0125-valid-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1844-replace-all-digits-with-characters) |
@@ -357,6 +358,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
@@ -402,4 +404,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
