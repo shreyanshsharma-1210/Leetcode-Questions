@@ -78,6 +78,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
 | [0066-plus-one](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
@@ -230,6 +231,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -370,4 +372,8 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
