@@ -89,6 +89,7 @@
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -183,6 +184,7 @@
 | [0069-sqrtx](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0069-sqrtx) |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -292,6 +294,7 @@
 | [0088-merge-sorted-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3983-subsequence-after-one-replacement) |
