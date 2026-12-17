@@ -53,6 +53,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -85,6 +86,7 @@
 | [0015-3sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0027-remove-element) |
+| [0055-jump-game](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
@@ -148,6 +150,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
