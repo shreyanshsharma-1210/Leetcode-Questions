@@ -197,6 +197,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0224-basic-calculator) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -263,6 +264,7 @@
 | [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0125-valid-palindrome) |
+| [0224-basic-calculator](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0224-basic-calculator) |
 | [1202-smallest-string-with-swaps](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -359,6 +361,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0050-powx-n) |
+| [0224-basic-calculator](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0224-basic-calculator) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -384,6 +387,7 @@
 | [0071-simplify-path](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0224-basic-calculator) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
