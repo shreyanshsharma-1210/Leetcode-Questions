@@ -320,6 +320,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -379,6 +380,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0071-simplify-path) |
+| [0155-min-stack](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0155-min-stack) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
