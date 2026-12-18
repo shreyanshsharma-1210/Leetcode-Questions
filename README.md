@@ -63,6 +63,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -118,6 +119,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -292,6 +294,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -423,4 +426,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
