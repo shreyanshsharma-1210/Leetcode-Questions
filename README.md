@@ -94,6 +94,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
@@ -193,6 +194,7 @@
 | [0066-plus-one](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0069-sqrtx) |
 | [0149-max-points-on-a-line](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -380,6 +382,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0071-simplify-path) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0155-min-stack) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
