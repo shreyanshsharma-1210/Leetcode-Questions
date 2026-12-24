@@ -205,6 +205,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0224-basic-calculator) |
+| [0319-bulb-switcher](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -457,4 +458,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
