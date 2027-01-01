@@ -262,6 +262,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0278-first-bad-version) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3934-smallest-unique-subarray) |
@@ -487,4 +488,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shreyanshsharma-1210/Leetcode-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
